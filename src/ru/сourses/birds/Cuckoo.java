@@ -2,7 +2,7 @@ package ru.сourses.birds;
 
 import java.util.Random;
 
-class Cuckoo extends Bird {
+public class Cuckoo extends Bird {
     private Random random = new Random();
 
     @Override

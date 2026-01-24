@@ -1,6 +1,6 @@
 package ru.сourses.geometry;
 
-class ClosedPolyLine extends PolyLine {
+public class ClosedPolyLine extends PolyLine {
 
     public ClosedPolyLine(Point... points) {
         super(points);

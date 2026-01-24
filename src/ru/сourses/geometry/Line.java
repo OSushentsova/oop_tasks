@@ -1,6 +1,6 @@
 package ru.сourses.geometry;
 
-class Line implements Measurable {
+public class Line implements Measurable {
     private Point start;
     private Point end;
 

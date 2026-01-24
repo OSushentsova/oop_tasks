@@ -1,6 +1,6 @@
 package ru.сourses.numbers;
 
-class Fraction extends Number {
+public class Fraction extends Number {
     private int num;
     private int denum;
 

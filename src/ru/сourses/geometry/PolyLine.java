@@ -1,6 +1,6 @@
 package ru.сourses.geometry;
 
-class PolyLine implements Measurable {
+public class PolyLine implements Measurable {
 
     protected Point[] points;
     public PolyLine(Point... points) {

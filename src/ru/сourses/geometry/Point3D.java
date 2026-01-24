@@ -1,6 +1,6 @@
 package ru.сourses.geometry;
 
-class Point3D extends Point {
+public class Point3D extends Point {
 
     private int z;
 

@@ -2,7 +2,7 @@ package ru.сourses.birds;
 
 import java.util.Random;
 
-class Parrot extends Bird {
+public class Parrot extends Bird {
 
     private String text;
     private Random random = new Random();
