@@ -1,5 +1,7 @@
 package ru.сourses.main;
 
+import java.util.Scanner;
+
 import ru.сourses.birds.Bird;
 import ru.сourses.birds.Cuckoo;
 import ru.сourses.birds.Parrot;
@@ -8,6 +10,7 @@ import ru.сourses.geometry.ClosedPolyLine;
 import ru.сourses.geometry.Point;
 import ru.сourses.geometry.PolyLine;
 import ru.сourses.numbers.Fraction;
+import ru.сourses.numbers.PowerCalculator;
 
 public class Main {
 
@@ -69,5 +72,18 @@ public class Main {
         System.out.println("\nКак Number:");
         System.out.println("intValue: " + num.intValue());
         System.out.println("doubleValue: " + num.doubleValue());
+
+        Scanner scanner = new Scanner(System.in);
+
+        System.out.println("Введите число X: ");
+        String xStr = scanner.nextLine();
+
+        System.out.println("Введите число Y: ");
+        String yStr = scanner.nextLine();
+
+        scanner.close();
+
+        double result = PowerCalculator.calculatePower(xStr, yStr);
+        System.out.println("Результат: " + result);
     }
 }
