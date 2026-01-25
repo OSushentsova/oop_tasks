@@ -69,5 +69,12 @@ public class Main {
         System.out.println("\nКак Number:");
         System.out.println("intValue: " + num.intValue());
         System.out.println("doubleValue: " + num.doubleValue());
+
+        Point myPoint = new Point(1, 2);
+        java.awt.Point awtPoint = new java.awt.Point(3, 4);
+
+        System.out.println("\nТочка по простому имени класса: " + myPoint);
+        System.out.println("Точка из пакета java.awt: " + awtPoint);
+
     }
 }
