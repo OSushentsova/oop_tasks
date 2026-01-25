@@ -69,5 +69,22 @@ public class Main {
         System.out.println("\nКак Number:");
         System.out.println("intValue: " + num.intValue());
         System.out.println("doubleValue: " + num.doubleValue());
+
+        // Создаем оригинальную точку
+        Point original = new Point(5, 10);
+        System.out.println("\nОригинал точки: " + original);
+
+        // Клонируем точку
+        Point clone = original.clone();
+        System.out.println("Клон точки: " + clone);
+
+        // Проверяем equals()
+        System.out.println("original.equals(clone): " + original.equals(clone)); // true
+        System.out.println("original == clone: " + (original == clone)); // false
+
+        // Проверяем hashCode()
+        System.out.println("Хеш-код оригинала: " + original.hashCode());
+        System.out.println("Хеш-код клона: " + clone.hashCode());
+        System.out.println("Хеш-коды равны: " + (original.hashCode() == clone.hashCode()));
     }
 }
