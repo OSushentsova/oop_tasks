@@ -1,37 +1,37 @@
 package ru.сourses.geometry;
 
-public class PolyLine implements Measurable {
+import java.util.Arrays;
+
+public class PolyLine {
 
     protected Point[] points;
+
     public PolyLine(Point... points) {
-        this.points = points;
+        this.points = points != null ? points : new Point[0];
+    }
+
+    // Исправленный length()
+    public double length() {
+        double sum = 0;
+        for (int i = 1; i < points.length; i++) {
+            double dx = points[i].getX() - points[i-1].getX();
+            double dy = points[i].getY() - points[i-1].getY();
+            sum += Math.sqrt(dx * dx + dy * dy);
+        }
+        return sum;
     }
 
     @Override
-    public double getLength() {
-        double length = 0;
-        for (int i = 0; i < points.length - 1; i++) {
-            double dx = points[i+1].getX() - points[i].getX();
-            double dy = points[i+1].getY() - points[i].getY();
-            length += Math.sqrt(dx*dx + dy*dy);
-        }
-        return length;
-    }
-
-    public boolean isClosed() {
-        return false;
+    public boolean equals(Object obj) {
+        if (this == obj) return true;
+        if (!(obj instanceof PolyLine)) return false;
+        PolyLine other = (PolyLine) obj;
+        return Arrays.equals(points, other.points);
     }
 
     @Override
-    public String toString() {
-        StringBuilder sb = new StringBuilder("PolyLine[");
-        for (int i = 0; i < points.length; i++) {
-            sb.append(points[i]);
-            if (i < points.length - 1) {
-                sb.append(" → ");
-            }
-        }
-        sb.append("]");
-        return sb.toString();
+    public int hashCode() {
+        return Arrays.hashCode(points);
     }
 }
+

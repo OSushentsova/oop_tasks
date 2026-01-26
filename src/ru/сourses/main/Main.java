@@ -4,7 +4,7 @@ import ru.сourses.birds.Bird;
 import ru.сourses.birds.Cuckoo;
 import ru.сourses.birds.Parrot;
 import ru.сourses.birds.Sparrow;
-import ru.сourses.geometry.ClosedPolyLine;
+//import ru.сourses.geometry.ClosedPolyLine;
 import ru.сourses.geometry.Point;
 import ru.сourses.geometry.PolyLine;
 import ru.сourses.numbers.Fraction;
@@ -87,31 +87,52 @@ public class Main {
 //        System.out.println("Хеш-код оригинала: " + original.hashCode());
 //        System.out.println("Хеш-код клона: " + clone.hashCode());
 //        System.out.println("Хеш-коды равны: " + (original.hashCode() == clone.hashCode()));
+//
+//        Point p1 = new Point(0, 0);
+//        Point p2 = new Point(10, 10);
+//        Point p3 = new Point(0, 0); // Такая же как p1
+//        Point p4 = new Point(10, 10); // Такая же как p2
+//
+//        Line line1 = new Line(p1, p2);
+//        Line line2 = new Line(p3, p4); // Те же координаты
+//        Line line3 = new Line(p1, new Point(5, 5)); // Другая линия
+//
+//        System.out.println("line1: " + line1);
+//        System.out.println("line2: " + line2);
+//        System.out.println("line1.equals(line2) = " + line1.equals(line2));
+//
+//        System.out.println("\nline3: " + line3);
+//        System.out.println("line1.equals(line3) = " + line1.equals(line3));
+//
+//        System.out.println("\nline1.hashCode() = " + line1.hashCode());
+//        System.out.println("line2.hashCode() = " + line2.hashCode());
+//        System.out.println("hashCode совпадают: " + (line1.hashCode() == line2.hashCode()));
+//
+//        Line clonedLine = line1.clone();
+//        System.out.println("\nОригинал: " + line1);
+//        System.out.println("Клон: " + clonedLine);
+//        System.out.println("clonedLine.equals(line1) = " + clonedLine.equals(line1));
+//        System.out.println("clonedLine == line1 = " + (clonedLine == line1));
 
-        Point p1 = new Point(0, 0);
-        Point p2 = new Point(10, 10);
-        Point p3 = new Point(0, 0); // Такая же как p1
-        Point p4 = new Point(10, 10); // Такая же как p2
+        PolyLine l1 = new PolyLine(
+                new Point(0, 0),
+                new Point(0, 10),
+                new Point(10, 10)
+        );
 
-        Line line1 = new Line(p1, p2);
-        Line line2 = new Line(p3, p4); // Те же координаты
-        Line line3 = new Line(p1, new Point(5, 5)); // Другая линия
+        PolyLine l2 = new PolyLine(
+                new Point(0, 0),
+                new Point(0, 10),
+                new Point(10, 10)
+        );
 
-        System.out.println("line1: " + line1);
-        System.out.println("line2: " + line2);
-        System.out.println("line1.equals(line2) = " + line1.equals(line2));
+        PolyLine l3 = new PolyLine(
+                new Point(0, 0),
+                new Point(10, 0),
+                new Point(10, 10)
+        );
 
-        System.out.println("\nline3: " + line3);
-        System.out.println("line1.equals(line3) = " + line1.equals(line3));
-
-        System.out.println("\nline1.hashCode() = " + line1.hashCode());
-        System.out.println("line2.hashCode() = " + line2.hashCode());
-        System.out.println("hashCode совпадают: " + (line1.hashCode() == line2.hashCode()));
-
-        Line clonedLine = line1.clone();
-        System.out.println("\nОригинал: " + line1);
-        System.out.println("Клон: " + clonedLine);
-        System.out.println("clonedLine.equals(line1) = " + clonedLine.equals(line1));
-        System.out.println("clonedLine == line1 = " + (clonedLine == line1));
+        System.out.println("l1.equals(l2): " + l1.equals(l2)); // true
+        System.out.println("l1.equals(l3): " + l1.equals(l3)); // false
     }
 }
