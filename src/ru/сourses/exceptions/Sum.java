@@ -13,12 +13,14 @@ public class Sum {
         String[] numbers = input.split(" ");
 
         for (String num : numbers) {
-            try {
-                sum += Double.parseDouble(num);
-            } catch (NumberFormatException e) {
-            }
-        }
+            Scanner numScanner = new Scanner(num);
 
+            if (numScanner.hasNextDouble()) {
+                sum += numScanner.nextDouble();
+            }
+
+            numScanner.close();
+        }
         System.out.println("Сумма: " + sum);
         scanner.close();
     }
