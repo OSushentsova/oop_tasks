@@ -1,20 +1,19 @@
 package ru.сourses.main;
 
 import java.util.List;
-import ru.сourses.collection.Swap;
+import ru.сourses.collection.BubbleSort;
 
 public class Main {
 
     public static void main(String[] args) {
-        Swap simpleSwap = new Swap();
-        int N = 8;
+        int[] numbers = {64, 34, 25, 12, 22, 11, 90};
 
-        List<Integer> numbers = simpleSwap.createList(N);
+        System.out.println("Исходный массив:");
+        BubbleSort.printArray(numbers);
 
-        simpleSwap.printList("Исходный список: ", numbers);
+        BubbleSort.bubbleSort(numbers);
 
-        simpleSwap.swapPairs(numbers);
-
-        simpleSwap.printList("После обмена: ", numbers);
+        System.out.println("Отсортированный массив:");
+        BubbleSort.printArray(numbers);
     }
 }
