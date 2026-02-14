@@ -1,19 +1,19 @@
 package ru.сourses.main;
 
-import java.util.List;
-import ru.сourses.collection.BubbleSort;
+import java.util.ArrayList;
+import ru.сourses.collection.ArrayReverse;
 
 public class Main {
 
     public static void main(String[] args) {
-        int[] numbers = {64, 34, 25, 12, 22, 11, 90};
+        ArrayList<Integer> numbers = ArrayReverse.createArrayList(8);
 
-        System.out.println("Исходный массив:");
-        BubbleSort.printArray(numbers);
+        System.out.println("Исходный список:");
+        ArrayReverse.printArrayList(numbers);
 
-        BubbleSort.bubbleSort(numbers);
+        ArrayReverse.reverse(numbers);
 
-        System.out.println("Отсортированный массив:");
-        BubbleSort.printArray(numbers);
+        System.out.println("После реверса:");
+        ArrayReverse.printArrayList(numbers);
     }
 }
