@@ -1,19 +1,15 @@
 package ru.сourses.main;
 
-import java.util.ArrayList;
-import ru.сourses.collection.ArrayReverse;
+import java.util.stream.Stream;
+import ru.сourses.collection.StreamToString;
 
 public class Main {
 
     public static void main(String[] args) {
-        ArrayList<Integer> numbers = ArrayReverse.createArrayList(8);
+        Stream<String> words = Stream.of("Привет", "как", "дела", "у", "тебя", "?");
 
-        System.out.println("Исходный список:");
-        ArrayReverse.printArrayList(numbers);
+        String result = StreamToString.getStringFromStream(words);
 
-        ArrayReverse.reverse(numbers);
-
-        System.out.println("После реверса:");
-        ArrayReverse.printArrayList(numbers);
+        System.out.println("Результат: " + result);
     }
 }
